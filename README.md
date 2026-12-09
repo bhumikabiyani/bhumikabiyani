@@ -52,7 +52,7 @@ Current Focus: Debugging AI-generated architectures, native iOS/Android bridge i
 
 | Domain | Technologies & Frameworks |
 | :--- | :--- |
-| **Mobile & Frontend** | `React Native` · `Expo` · `TypeScript` · `React` · `Next.js` · `Android (16KB)` · `iOS Native` · `Hermes` |
+| **Mobile & Frontend** | `React Native` · `Expo` · `TypeScript` · `React` · `Next.js` · `Android (16KB)` · `iOS Native` · `Hermes`, `Kotlin` |
 | **Backend & Systems** | `Go (Golang)` · `Node.js` · `Express.js` · `FastAPI` · `BFF Architecture` · `RESTful Microservices` |
 | **Databases & Cloud** | `PostgreSQL` · `Redis` · `AWS (Polly, S3)` · `Docker` · `Git` · `CI/CD Workflows` |
 | **Applied AI & ML** | `LLM Integrations` · `Groq Llama 3.3 70B` · `AWS Polly Neural TTS` · `AI App Debugging & Fixes` |
